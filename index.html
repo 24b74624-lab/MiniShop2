@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniShop — Fashion Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span class="logo">M</span> MiniShop<span class="pink">.</span></a>
+  <nav><a href="#catalog">Каталог</a><a href="#stylist">Стилист</a><a href="#look">Составить образ</a><a href="#favorites">Избранное</a></nav>
+  <button class="cartbtn" id="cartOpen">Корзина <b id="cartCount">0</b></button>
+</header>
+<section class="hero">
+  <div><p class="eyebrow">YOUR STYLE · YOUR RULES</p><h1>Найди свой<br><span>fashion mood</span></h1>
+  <p class="heroText">Одежда, аксессуары и образы, которые отражают именно тебя.</p>
+  <a class="primary" href="#catalog">Смотреть каталог <span>↗</span></a></div>
+  <div class="heroArt"><img src="assets/products/handbag.jpg" alt="Стильная сумка"><div class="floating">NEW<br><strong>COLLECTION</strong></div></div>
+</section>
+<div class="ticker">MINISHOP FASHION STORE　✦　FIND YOUR STYLE　✦　MAKE YOUR LOOK　✦　MINISHOP FASHION STORE　✦</div>
+<main>
+<section id="catalog" class="section">
+<div class="sectionhead"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Каталог <span>товаров</span></h2></div><span class="muted" id="productTotal">6 товаров</span></div>
+<div class="filters"><input id="search" placeholder="Поиск товара…"><select id="category"><option value="all">Все категории</option><option>Одежда</option><option>Сумки</option><option>Аксессуары</option><option>Обувь</option></select><select id="sort"><option value="default">Сначала популярные</option><option value="low">Сначала дешевле</option><option value="high">Сначала дороже</option><option value="az">По названию А–Я</option></select></div>
+<div class="products" id="products"></div>
+</section>
+<section id="stylist" class="section darkpanel"><div><p class="eyebrow">STYLE ASSISTANT</p><h2>Твой персональный<br><span>стилист</span></h2><p>Ответь на пару вопросов и получи идею образа под настроение.</p></div><div class="quiz"><label>Куда собираешься?<select id="occasion"><option>На учёбу / каждый день</option><option>На свидание</option><option>На вечеринку</option><option>На прогулку</option></select></label><label>Какой стиль ближе?<select id="vibe"><option>Casual</option><option>Elegant</option><option>Street style</option><option>Minimal</option><option>Romantic</option></select></label><label>Бюджет<select id="budget"><option value="15000">До 15 000 ₸</option><option value="30000">До 30 000 ₸</option><option value="50000">До 50 000 ₸</option></select></label><button class="primary" id="recommend">Подобрать образ ✨</button><div id="stylistResult"></div></div></section>
+<section id="look" class="section"><div class="sectionhead"><div><p class="eyebrow">MIX & MATCH</p><h2>Составь <span>образ</span></h2></div><p class="muted">Выбери вещи и собери комплект</p></div><div class="builder"><div class="builderChoices" id="builderChoices"></div><div class="lookPreview"><p class="eyebrow">YOUR OUTFIT</p><div id="lookItems">Пока образ пустой — добавь товары слева.</div><h3>Итого: <span id="lookTotal">0 ₸</span></h3><button class="primary" id="buyLook">Добавить образ в корзину</button></div></div></section>
+<section id="favorites" class="section"><div class="sectionhead"><div><p class="eyebrow">SAVED ITEMS</p><h2>Твоё <span>избранное</span></h2></div></div><div class="products" id="favoriteProducts"></div><p class="muted" id="emptyFav">Пока нет избранных товаров. Нажми ♡ на понравившейся карточке.</p></section>
+</main>
+<footer><a class="brand" href="#"><span class="logo">M</span> MiniShop<span class="pink">.</span></a><p>Fashion is a feeling. © 2026 MiniShop</p><small>GitHub Pages версия — демонстрационный каталог. PHP/MySQL функции не подключены.</small></footer>
+<div class="drawer" id="cartDrawer"><div class="drawerhead"><h2>Корзина</h2><button id="cartClose">✕</button></div><div id="cartItems"></div><h3>Итого: <span id="cartTotal">0 ₸</span></h3><button class="primary" id="checkout">Оформить (демо)</button><p class="muted" id="checkoutMsg"></p></div><div class="shade" id="shade"></div>
+<script src="script.js"></script>
+</body></html>
