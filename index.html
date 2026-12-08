@@ -1,34 +1,40 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MiniShop — Fashion Store</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="top">
-  <a class="brand" href="#"><span class="logo">M</span> MiniShop<span class="pink">.</span></a>
-  <nav><a href="#catalog">Каталог</a><a href="#stylist">Стилист</a><a href="#look">Составить образ</a><a href="#favorites">Избранное</a></nav>
-  <button class="cartbtn" id="cartOpen">Корзина <b id="cartCount">0</b></button>
-</header>
-<section class="hero">
-  <div><p class="eyebrow">YOUR STYLE · YOUR RULES</p><h1>Найди свой<br><span>fashion mood</span></h1>
-  <p class="heroText">Одежда, аксессуары и образы, которые отражают именно тебя.</p>
-  <a class="primary" href="#catalog">Смотреть каталог <span>↗</span></a></div>
-  <div class="heroArt"><img src="assets/products/handbag.jpg" alt="Стильная сумка"><div class="floating">NEW<br><strong>COLLECTION</strong></div></div>
-</section>
-<div class="ticker">MINISHOP FASHION STORE　✦　FIND YOUR STYLE　✦　MAKE YOUR LOOK　✦　MINISHOP FASHION STORE　✦</div>
+<!doctype html><html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MiniShop — Fashion Store</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/style.css"></head><body><header class="header"><a class="logo" href="#home">✦ MINI<span>SHOP</span></a><nav><a href="#home">Басты бет</a><a href="#catalog">Каталог</a><a href="#stylist">Стилист</a><a href="#delivery">Жеткізу</a><a href="#about">Біз туралы</a></nav><div class="header-actions"><button id="loginBtn" class="ghost" type="button">Кіру</button><button id="cartBtn" class="pink" type="button">Себет <b id="cartCount">0</b></button></div></header>
 <main>
-<section id="catalog" class="section">
-<div class="sectionhead"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Каталог <span>товаров</span></h2></div><span class="muted" id="productTotal">6 товаров</span></div>
-<div class="filters"><input id="search" placeholder="Поиск товара…"><select id="category"><option value="all">Все категории</option><option>Одежда</option><option>Сумки</option><option>Аксессуары</option><option>Обувь</option></select><select id="sort"><option value="default">Сначала популярные</option><option value="low">Сначала дешевле</option><option value="high">Сначала дороже</option><option value="az">По названию А–Я</option></select></div>
-<div class="products" id="products"></div>
-</section>
-<section id="stylist" class="section darkpanel"><div><p class="eyebrow">STYLE ASSISTANT</p><h2>Твой персональный<br><span>стилист</span></h2><p>Ответь на пару вопросов и получи идею образа под настроение.</p></div><div class="quiz"><label>Куда собираешься?<select id="occasion"><option>На учёбу / каждый день</option><option>На свидание</option><option>На вечеринку</option><option>На прогулку</option></select></label><label>Какой стиль ближе?<select id="vibe"><option>Casual</option><option>Elegant</option><option>Street style</option><option>Minimal</option><option>Romantic</option></select></label><label>Бюджет<select id="budget"><option value="15000">До 15 000 ₸</option><option value="30000">До 30 000 ₸</option><option value="50000">До 50 000 ₸</option></select></label><button class="primary" id="recommend">Подобрать образ ✨</button><div id="stylistResult"></div></div></section>
-<section id="look" class="section"><div class="sectionhead"><div><p class="eyebrow">MIX & MATCH</p><h2>Составь <span>образ</span></h2></div><p class="muted">Выбери вещи и собери комплект</p></div><div class="builder"><div class="builderChoices" id="builderChoices"></div><div class="lookPreview"><p class="eyebrow">YOUR OUTFIT</p><div id="lookItems">Пока образ пустой — добавь товары слева.</div><h3>Итого: <span id="lookTotal">0 ₸</span></h3><button class="primary" id="buyLook">Добавить образ в корзину</button></div></div></section>
-<section id="favorites" class="section"><div class="sectionhead"><div><p class="eyebrow">SAVED ITEMS</p><h2>Твоё <span>избранное</span></h2></div></div><div class="products" id="favoriteProducts"></div><p class="muted" id="emptyFav">Пока нет избранных товаров. Нажми ♡ на понравившейся карточке.</p></section>
-</main>
-<footer><a class="brand" href="#"><span class="logo">M</span> MiniShop<span class="pink">.</span></a><p>Fashion is a feeling. © 2026 MiniShop</p><small>GitHub Pages версия — демонстрационный каталог. PHP/MySQL функции не подключены.</small></footer>
-<div class="drawer" id="cartDrawer"><div class="drawerhead"><h2>Корзина</h2><button id="cartClose">✕</button></div><div id="cartItems"></div><h3>Итого: <span id="cartTotal">0 ₸</span></h3><button class="primary" id="checkout">Оформить (демо)</button><p class="muted" id="checkoutMsg"></p></div><div class="shade" id="shade"></div>
-<script src="script.js"></script>
-</body></html>
+<section class="hero" id="home"><div><small>YOUR STYLE. YOUR RULES.</small><h1>Сенің стилің.<br>Сенің <em>таңдауың.</em></h1><p>Өзіңе ұнайтын образдарды тап. Сәнді болу енді оңай.</p><a class="pink" href="#catalog">Коллекцияны көру ↗</a><div class="stats"><b>6+<small>Тауар</small></b><b>24/7<small>Онлайн дүкен</small></b><b>100%<small>Сенің таңдауың</small></b></div></div><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000" alt="Fashion"></section>
+<section class="section"><h2>Сатып алудың жаңа деңгейі</h2><div class="cards"><article>✦<h3>Жылдам іздеу</h3><p>Қажетті тауарды тез табыңыз.</p></article><article>♡<h3>Таңдаулылар</h3><p>Ұнаған тауарларды сақтаңыз.</p></article><article>✧<h3>Жеке стилист</h3><p>Өзіңізге сай стиль таңдаңыз.</p></article><article>↗<h3>Жеткізу</h3><p>Ыңғайлы жеткізу әдісін таңдаңыз.</p></article></div></section>
+<section class="section" id="catalog"><h2>Тауарлар каталогы</h2><div class="toolbar"><input id="search" placeholder="⌕ Тауарды іздеу..."><select id="sortSelect"><option value="default">Сұрыптау</option><option value="cheap">Арзаннан қымбатқа</option><option value="expensive">Қымбаттан арзанға</option><option value="name">Атауы бойынша</option></select><select id="pageSize"><option>6</option><option>9</option><option>12</option></select></div><div id="filters" class="filters"><button data-category="Барлығы" class="active">Барлығы</button><button data-category="Аяқ киім">Аяқ киім</button><button data-category="Сөмкелер">Сөмкелер</button><button data-category="Аксессуарлар">Аксессуарлар</button><button data-category="Киім">Киім</button></div><div class="price"><input id="minPrice" type="number" value="0" placeholder="Мин. баға"><input id="maxPrice" type="number" value="100000" placeholder="Макс. баға"><button id="applyPrice">Бағаны сүзу</button></div><div id="products" class="products">Жүктелуде...</div><div id="pagination" class="pagination"></div><p id="resultCount"></p></section>
+<section class="section tryon-section" id="virtual-stylist">
+<div class="tryon-heading"><small>MINISHOP VIRTUAL FITTING ROOM</small><h2>Өз образыңды 3D форматта жаса</h2><p>Манекенді айналдырып, киімдерді ауыстыр. Дайын образды себетке қос.</p></div>
+<div class="tryon-layout">
+  <div class="tryon-stage">
+    <div class="tryon-stage-label">3D FITTING ROOM <span>● LIVE</span></div>
+    <div id="tryon3d" aria-label="Айналдыруға болатын 3D сән манекені"></div>
+    <div class="tryon-hint">Манекенді тышқанмен немесе саусақпен сүйреп айналдыр</div>
+  </div>
+  <div class="tryon-controls">
+    <label>Стиль<select id="tryonStyle"><option value="casual">Casual</option><option value="oldmoney">Old Money</option><option value="street">Streetwear</option><option value="sport">Sport</option><option value="elegant">Elegant</option></select></label>
+    <div class="tryon-group"><b>Үстіңгі киім</b><div class="tryon-options" id="topOptions">
+      <button data-top="tee" class="selected">Футболка</button><button data-top="hoodie">Худи</button><button data-top="blouse">Блуза</button><button data-top="jacket">Жакет</button>
+    </div></div>
+    <div class="tryon-group"><b>Төменгі киім</b><div class="tryon-options" id="bottomOptions">
+      <button data-bottom="pants" class="selected">Шалбар</button><button data-bottom="skirt">Белдемше</button><button data-bottom="shorts">Шорты</button>
+    </div></div>
+    <div class="tryon-group"><b>Түс</b><div class="tryon-options color-options" id="colorOptions">
+      <button data-color="#e9d7ca" style="--swatch:#e9d7ca" class="selected" aria-label="Бежевый"></button><button data-color="#25202b" style="--swatch:#25202b" aria-label="Қара"></button><button data-color="#c76b91" style="--swatch:#c76b91" aria-label="Қызғылт"></button><button data-color="#8296ad" style="--swatch:#8296ad" aria-label="Көк"></button><button data-color="#6d806b" style="--swatch:#6d806b" aria-label="Жасыл"></button>
+    </div></div>
+    <div class="tryon-price"><span>Образдың бағасы</span><strong id="tryonPrice">0 ₸</strong></div>
+    <button id="tryonAdd" class="pink full-width" type="button">♡ Образды себетке қосу</button>
+    <p class="tryon-note">3D киім көрінісі — виртуалды демонстрация. Себетке қосылғанда қолжетімді каталог тауарлары таңдалады.</p>
+  </div>
+</div></section>
+<section class="section stylist" id="stylist"><div><small>YOUR PERSONAL STYLIST</small><h2>Өзіңе мінсіз образ таңда!</h2><p>Стиль мен бюджет таңда.</p><select id="styleChoice"><option>Casual</option><option>Old Money</option><option>Minimalism</option><option>Streetwear</option><option>Sport</option></select><select id="styleBudget"><option value="20000">20 000 ₸ дейін</option><option value="30000">30 000 ₸ дейін</option><option value="50000">50 000 ₸ дейін</option><option value="100000">100 000 ₸ дейін</option></select><button id="stylistBtn" class="pink">Маған образ таңда ✦</button><div id="stylistResult"></div></div><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900" alt="Style"></section>
+<section class="section" id="delivery"><h2>Жеткізу әдістері</h2><div class="cards"><article>🚗<h3>Курьер</h3>1–2 күн</article><article>📦<h3>Өзі алып кету</h3>Тегін</article><article>⚡<h3>Экспресс</h3>Сол күні</article><article>✈️<h3>Әуе арқылы</h3>1–3 күн</article><article>🏤<h3>Пошта</h3>3–7 күн</article><article>🔐<h3>Постамат</h3>Ыңғайлы</article></div></section>
+<section class="section"><h2>Саған арналған мүмкіндіктер</h2><div class="cards"><article><h3>Таңдаулылар</h3><button id="wishlistBtn">Көру ♡ <span id="wishlistCount">0</span></button></article><article><h3>Промокод MINI10</h3><button id="promoBtn">Промокод енгізу</button></article><article><h3>Тапсырыстар</h3><button id="ordersBtn">Тарихты көру</button></article><article><h3>Тауарларды басқару</h3><a href="admin/products.php">Admin CRUD →</a></article></div></section>
+<section class="about" id="about"><small>ABOUT MINISHOP</small><h2>Fashion is not just clothes.<br><em>It's your identity.</em></h2><p>MiniShop — сәнді, ыңғайлы және заманауи онлайн сауда кеңістігі.</p></section></main>
+<div class="overlay" id="cartOverlay"><div class="modal"><button data-close="cartOverlay" class="x">×</button><h2>Себетіңіз</h2><div id="cartItems"></div><h3 id="cartTotal">0 ₸</h3><button id="checkoutBtn" class="pink">Тапсырысты рәсімдеу</button></div></div>
+<div class="overlay" id="checkoutOverlay"><div class="modal"><button data-close="checkoutOverlay" class="x">×</button><h2>Тапсырысты рәсімдеу</h2><form id="checkoutForm"><input name="customerName" placeholder="Аты-жөніңіз" required minlength="2"><input name="phone" placeholder="Телефон" required><textarea name="address" placeholder="Мекенжай" required></textarea><select name="deliveryMethod"><option>Курьер</option><option>Өзі алып кету</option><option>Экспресс</option><option>Әуе арқылы</option><option>Пошта</option><option>Постамат</option></select><select name="paymentMethod"><option>Kaspi</option><option>Карта</option></select><input name="promoCode" placeholder="Промокод MINI10"><p id="checkoutMessage"></p><button class="pink">Растау</button></form></div></div>
+<div class="overlay" id="authOverlay"><div class="modal"><button data-close="authOverlay" class="x">×</button><h2 id="authTitle">Жүйеге кіру</h2><form id="authForm"><input id="authName" name="name" placeholder="Атыңыз"><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Пароль (8 таңба)" required minlength="8"><button class="pink" id="authSubmit">Кіру</button></form><p><span id="authSwitchText">Аккаунтыңыз жоқ па?</span> <button id="authSwitch">Тіркелу</button></p><p id="authMessage"></p></div></div>
+<div class="overlay" id="ordersOverlay"><div class="modal"><button data-close="ordersOverlay" class="x">×</button><h2>Менің тапсырыстарым</h2><div id="ordersList"></div><button id="logoutBtn">Аккаунттан шығу</button></div></div>
+<div class="overlay" id="wishlistOverlay"><div class="modal"><button data-close="wishlistOverlay" class="x">×</button><h2>Таңдаулылар</h2><div id="wishlistItems"></div></div></div>
+<div class="overlay" id="promoOverlay"><div class="modal"><button data-close="promoOverlay" class="x">×</button><h2>Промокод</h2><input id="promoInput" placeholder="MINI10"><button id="applyPromoBtn" class="pink">Қолдану</button><p id="promoMessage"></p></div></div>
+<footer class="footer">✦ MINI<span>SHOP</span><p>Fashion is your way to express yourself.</p><small>© 2026 MiniShop</small></footer><div id="toast" class="toast"></div><script>window.MINISHOP_USER=null;window.MINISHOP_BASE="";</script><script src="assets/js/app.js"></script><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script><script type="module" src="assets/js/tryon3d.js"></script></body></html>
